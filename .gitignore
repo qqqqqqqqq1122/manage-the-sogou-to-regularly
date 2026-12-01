@@ -1,0 +1,5 @@
+# scratch output - not part of the toolkit
+logs/
+reports/
+backups/
+*.tmp
